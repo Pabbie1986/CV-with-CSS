@@ -1,0 +1,17 @@
+body {
+    background-color: aqua;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1 h2 h3 {
+    color: blue;
+    height: 2px;
+}
+.card{
+background-color: aliceblue;
+}
+#main-title {
+text-transform: uppercase;
+}
+nav a {
+    text-decoration: solid;
+}
